@@ -11,7 +11,7 @@ Website: https://agecalculatorbetweentwodates.com
 ## Download
 
 Download the latest release (v1.0.0) from the Releases page:
-https://github.com/laibaart8/age-calculator-extension/releases/tag/v1.0.0
+https://github.com/agecalculatorextension/age-calculator-extension/releases/tag/v1.0.0
 
 - Microsoft Edge / Chrome: `age-calculator-edge.zip`
 - Mozilla Firefox: `age-calculator-firefox.zip`
